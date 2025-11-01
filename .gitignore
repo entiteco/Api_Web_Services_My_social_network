@@ -1,0 +1,11 @@
+# System files
+.DS_Store
+
+# Dependencies
+node_modules
+
+# Environment files (NEVER SHARE)
+.env
+
+# Logs
+npm-debug.log*

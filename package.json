@@ -1,0 +1,32 @@
+{
+  "name": "my-social-network-api",
+  "version": "1.0.0",
+  "description": "API backend for the My Social Network project.",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "dev": "npx eslint ./src/**/*.mjs && node index.mjs ",
+    "prod": "node index.mjs production",
+    "lint": "npx eslint ./src/**/*.mjs",
+    "lint:fix": "npx eslint ./src/**/*.mjs --fix"
+  },
+  "author": "kzm",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.2",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "globals": "^16.4.0"
+  },
+  "license": "ISC"
+}
